@@ -27,9 +27,7 @@ LEFT JOIN public.service_loan sl
 LEFT JOIN public.khazanah kh
 	ON kh.id = ad.khazanah_id
 WHERE ad.temporary_number = '664' and kh.title like 'Arsip Tekstual Sekretariat Negara Kabinet Perdana Menteri RI 1950-1959 Jilid II'
-ORDER BY sla.created_at DESC;
-
-`
+ORDER BY sla.created_at DESC;`
 
 ubah nomor arsip dan nama khazanah
 <img width="1796" height="864" alt="image" src="https://github.com/user-attachments/assets/b78455a8-3f55-415d-b1cf-7153f46db621" />
